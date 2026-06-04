@@ -1,0 +1,7 @@
+# Dự án sử dụng HTML, CSS, và JavaScript thuần (Static Web Page)
+# Không yêu cầu cài đặt thêm các thư viện Python/Pip bên ngoài.
+#
+# Cách chạy:
+# 1. Mở trực tiếp file index.html bằng trình duyệt.
+# 2. Hoặc chạy máy chủ cục bộ bằng lệnh:
+#    python -m http.server 8000
